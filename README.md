@@ -1,4 +1,4 @@
-## Made basic animation and made bouncing ball.
+## Made basic bouncing ball animation.
 
 ## HTML CSS
 
